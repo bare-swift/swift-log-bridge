@@ -5,7 +5,6 @@ import Bytes
 import Logging
 import OTLPExporter
 import LogOTLP
-import Synchronization
 import Time
 import Tracing
 import TracingOTLP
@@ -33,7 +32,7 @@ public final class OTLPLogHandler: LogHandler, @unchecked Sendable {
     let resource: OTLP.Resource
     let scope: OTLP.InstrumentationScope
     private let nextWallInstant: @Sendable () -> Time.Instant
-    private let buffer: Mutex<[OTLP.LogRecord]>
+    private let buffer: Lock<[OTLP.LogRecord]>
 
     public init(
         resource: OTLP.Resource = OTLP.Resource(),
@@ -46,7 +45,7 @@ public final class OTLPLogHandler: LogHandler, @unchecked Sendable {
         self.logLevel = logLevel
         self.metadata = [:]
         self.nextWallInstant = nextWallInstant
-        self.buffer = Mutex([])
+        self.buffer = Lock([])
     }
 
     public subscript(metadataKey key: String) -> Logger.Metadata.Value? {
