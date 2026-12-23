@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Depends on swift-otlp-exporter 1.0 (was 0.x), so the package can share a build with the rest of the ecosystem (RFC-0054). In SwiftPM, `from: "0.1.0"` stops below 1.0.0. The 1.0 APIs match the last 0.x, so nothing else changes. Also moves to swift-tracing-otlp 0.5, swift-log-otlp 0.5 and swift-distributed-tracing-bridge 0.4, which are on the same 1.0 dependency.
+
 ## [0.2.0] - 2026-12-20
 
 ### Changed
