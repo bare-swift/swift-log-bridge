@@ -16,10 +16,10 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-distributed-tracing.git", from: "1.0.0"),
         .package(url: "https://github.com/bare-swift/swift-bytes.git", from: "1.0.0"),
         .package(url: "https://github.com/bare-swift/swift-time.git", from: "0.1.0"),
-        .package(url: "https://github.com/bare-swift/swift-otlp-exporter.git", from: "0.2.0"),
-        .package(url: "https://github.com/bare-swift/swift-tracing-otlp.git", from: "0.4.0"),
-        .package(url: "https://github.com/bare-swift/swift-log-otlp.git", from: "0.4.0"),
-        .package(url: "https://github.com/bare-swift/swift-distributed-tracing-bridge.git", from: "0.3.0")
+        .package(url: "https://github.com/bare-swift/swift-otlp-exporter.git", from: "1.0.0"),
+        .package(url: "https://github.com/bare-swift/swift-tracing-otlp.git", from: "0.5.0"),
+        .package(url: "https://github.com/bare-swift/swift-log-otlp.git", from: "0.5.0"),
+        .package(url: "https://github.com/bare-swift/swift-distributed-tracing-bridge.git", from: "0.4.0")
     ],
     targets: [
         .target(
